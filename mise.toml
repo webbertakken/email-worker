@@ -1,5 +1,5 @@
 [tools]
-node = "26.13.1"
+node = "26.14.0"
 yarn = "4.19.0"
 actionlint = "latest"
 shellcheck = "latest"
